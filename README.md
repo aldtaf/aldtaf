@@ -1,4 +1,8 @@
-## Hi there 👋
+## WELCOME 👋
+
+My Personal Github Profile
+
+## BS Information Technology Student | New Era University
 
 ## About me:
 I am Ace Lovie D. Tafalla, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. 
@@ -40,4 +44,3 @@ My journey in tech has started when I took the BS Information Technology program
 ## You may reach me at:
 - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/ace-lovie-tafalla-b31225451/)
 - **Email:** [acetafalla14@gmail.com](mailto:acetafalla14@gmail.com)
-
